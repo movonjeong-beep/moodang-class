@@ -214,15 +214,14 @@
 }
 
 .story-list {
-  display: flex;
-  flex-wrap: wrap;
   margin-top: 2.5rem;
+  column-count: auto;
+  column-width: 300px; /* 최소 크기 */
+  column-gap: 2;
 }
 
 .story-list li {
-  /* fx1-1-50p */
-  flex: 1 1 45%;
-  aspect-ratio: 1/0.8235; /* asr: 종횡비-> 가로에 대한 세로의 비율 */
+  margin-bottom: 2rem; /* mb2r */
 }
 
 .map {
@@ -336,50 +335,45 @@
   /* .team-sliderpwrap .swiper-slide {
     min-height: 42rem; */
 
-    .story-best {
-      flex-direction: row; /* fxdr */
-    }
-
-    .story-best > * {
-      font: 1 1 48%;
-    }
-
-    .story-list {
-      gap: 3rem;
-    }
-
-    .map {
-      aspect-ratio: 1/0.61;
-    }
-
-    .contact-con {
-      padding: 9.7659vw 16.5039vw;
-    }
-
-    .contact-form {
-      width: 64.6rem;
-      width: 65.7172%;
-      margin: 0 auto;
-    }
-    .f-wrap .f-row {
-      flex-direction: row; /* fxdr */
-    }
-
-    .f-wrap .f-row input,
-    .f-wrap .f-row textarea {
-      flex: 1 1 45%;
-    }
-
-    .f-wrap .inner {
-      flex-direction: row;
-      justify-content: space-between;
-
-      .fooer p {
-        margin-right: auto; /* mra */
-      }
-    }
+  .story-best {
+    flex-direction: row; /* fxdr */
   }
 
+  .story-best > * {
+    font: 1 1 48%;
+  }
+
+  .map {
+    aspect-ratio: 1/0.61;
+  }
+
+  .contact-con {
+    padding: 9.7659vw 16.5039vw;
+  }
+
+  .contact-form {
+    width: 64.6rem;
+    width: 65.7172%;
+    margin: 0 auto;
+  }
+  .f-wrap .f-row {
+    flex-direction: row; /* fxdr */
+  }
+
+  .f-wrap .f-row input,
+  .f-wrap .f-row textarea {
+    flex: 1 1 45%;
+  }
+
+  .f-wrap .inner {
+    flex-direction: row;
+    justify-content: space-between;
+
+    .fooer p {
+      margin-right: auto; /* mra */
+    }
+  }
+}
 
 @media (min-width: 1170px) {
   .inner {
@@ -400,10 +394,6 @@
 
 .btn-menu {
   display: none;
-}
-
-.story-list li {
-  flex: 1 1 30%;
 }
 
 .contact {
